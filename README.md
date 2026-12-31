@@ -36,5 +36,4 @@ Official reproducibility repository for our IJIES R3 manuscript.
 - `t5_error_analysis_summary.json`, `error_analysis_by_cosine_quartile.csv`, `table7_real_examples.csv`
 - `test_stratified_by_publisher.csv`, `generalization_lopo_grouped_chrono.csv`, `lopo_summary_mean_std.csv`
 - `table10_clustering_multiseed.csv`, `topic_cluster_utility_test.csv`, `experiment_config.json`
-- `Blinded_Human_Eval_120_WithBodies.xlsx` — Stratified 120-article blinded evaluation workbook with full bodies
 - `fig2_confusion_matrices.png`, `fig3_reliability_calibration.png`, `fig4_tsne_clusters.png` (300 DPI)
